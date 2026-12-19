@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+joblib #model save kara sathi
+pytest #use for automatically test 
+
+
